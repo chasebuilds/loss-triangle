@@ -1,0 +1,38 @@
+# loss-triangle policy. Every value here is an illustrative example for the synthetic demo,
+# not a benchmark and not a recommendation: set them for your own book.
+
+[triangle]
+origin = "year"            # origin (accident) period: "year" or "quarter"
+development = "year"       # development period: "year" or "quarter" (not longer than origin)
+as_of = "2025-12-31"       # valuation date; later dates are flagged LT006 and left out
+lines = ["auto_liability", "general_liability", "property"]
+
+[factors]
+# Average used for the selected age-to-age factors: "volume", "simple", "volume_latest",
+# "simple_latest" or "medial_latest" (latest n, highest and lowest left out).
+average = "volume"
+latest_n = 5
+# Calendar periods whose link ratios are left out of every average, such as ["2023"].
+excluded_diagonals = []
+# Tail: "none", "value" (use tail_value) or "exponential" (fit ln(f - 1) against age).
+tail = "exponential"
+tail_value = 1.0
+tail_fit_from = 24         # first age in months whose factor feeds the exponential fit
+
+# User picks: a selected factor for an age-to-age step overrides the average, such as
+# "12-24" = 1.85. Keys are the from and to ages in months.
+[factors.selected]
+
+[apriori]
+# A-priori loss ratios for Bornhuetter-Ferguson, per line of business.
+auto_liability = 0.72
+general_liability = 0.66
+property = 0.58
+
+[bootstrap]
+n = 1000                   # ODP bootstrap iterations per line
+seed = 20251231
+
+[diagnostics]
+ave_tolerance_pct = 10.0   # actual vs expected on the latest diagonal: flag beyond this
+residual_limit = 3.0       # standardized Pearson residuals beyond this are listed

@@ -1,0 +1,31 @@
+file,line,claim_id,rule,severity,field,text
+claims.csv,576,PR1600113,LT003,error,line_of_business,unknown line 'marine'
+claims.csv,641,PR1600299,LT004,error,transaction_date,"transaction 2016-06-06, accident 2016-06-15"
+claims.csv,8241,PR1900221,LT001,error,,same values as an earlier row
+claims.csv,10128,AL1900072,LT002,error,status,unknown status 'pending'
+claims.csv,10205,AL1900346,LT005,error,report_date,"reported 2019-10-14, accident 2019-10-18"
+claims.csv,12782,PR1900235,LT004,error,transaction_date,"transaction 2019-07-16, accident 2019-07-25"
+claims.csv,18429,GL2000015,LT002,error,accident_date,impossible date: '2021-02-30'
+claims.csv,19301,AL2200063,LT003,error,line_of_business,unknown line 'marine'
+claims.csv,21770,GL2200156,LT005,error,report_date,"reported 2022-05-17, accident 2022-05-21"
+claims.csv,23299,,LT002,error,claim_id,blank claim id
+claims.csv,24981,AL2300230,LT001,error,,same values as an earlier row
+claims.csv,25168,PR2499008,LT011,warning,transaction_date,"transaction 2024-03-20, reported 2024-04-09"
+claims.csv,25233,AL2499009,LT011,warning,transaction_date,"transaction 2024-03-28, reported 2024-04-09"
+claims.csv,25419,AL2499005,LT007,warning,accident_date,header differs from the first row
+claims.csv,25423,GL2499006,LT007,warning,accident_date,header differs from the first row
+claims.csv,25527,PR2499007,LT010,warning,status,closed with 1000.00 of case reserve left
+claims.csv,25579,AL2499010,LT012,warning,status,reopened after status open
+claims.csv,25623,AL2499003,LT009,warning,case_reserve_change,case reserve goes to -1000.00
+claims.csv,25735,GL2499011,LT012,warning,status,reopened after status open
+claims.csv,25779,PR2300191,LT003,error,line_of_business,unknown line 'marine'
+claims.csv,25790,GL2499004,LT009,warning,case_reserve_change,case reserve goes to -1000.00
+claims.csv,25853,AL2499005,LT010,warning,status,closed with 2000.00 of case reserve left
+claims.csv,25865,PR2400005,LT001,error,,same values as an earlier row
+claims.csv,26016,AL2499001,LT008,warning,paid_amount,incurred goes to -500.00
+claims.csv,26019,GL2499006,LT010,warning,status,closed with 3000.00 of case reserve left
+claims.csv,26334,PR2499002,LT008,warning,paid_amount,incurred goes to -200.00
+claims.csv,29700,AL2400496,LT002,error,paid_amount,not an amount: '12O.00'
+claims.csv,31852,AL1800324,LT006,error,transaction_date,2026-01-02 is after the as-of date 2025-12-31
+claims.csv,31853,PR2100291,LT006,error,transaction_date,2026-01-03 is after the as-of date 2025-12-31
+claims.csv,31854,PR1600233,LT006,error,transaction_date,2026-01-04 is after the as-of date 2025-12-31
